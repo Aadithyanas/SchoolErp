@@ -1,0 +1,394 @@
+[
+  {
+    "id": "class_1_sec_0",
+    "name": "A",
+    "classId": "class_1",
+    "classTeacherId": "teacher_22",
+    "capacity": 30
+  },
+  {
+    "id": "class_1_sec_1",
+    "name": "B",
+    "classId": "class_1",
+    "classTeacherId": "teacher_11",
+    "capacity": 30
+  },
+  {
+    "id": "class_1_sec_2",
+    "name": "C",
+    "classId": "class_1",
+    "classTeacherId": "teacher_15",
+    "capacity": 30
+  },
+  {
+    "id": "class_1_sec_3",
+    "name": "D",
+    "classId": "class_1",
+    "classTeacherId": "teacher_66",
+    "capacity": 30
+  },
+  {
+    "id": "class_2_sec_0",
+    "name": "A",
+    "classId": "class_2",
+    "classTeacherId": "teacher_54",
+    "capacity": 30
+  },
+  {
+    "id": "class_2_sec_1",
+    "name": "B",
+    "classId": "class_2",
+    "classTeacherId": "teacher_75",
+    "capacity": 30
+  },
+  {
+    "id": "class_2_sec_2",
+    "name": "C",
+    "classId": "class_2",
+    "classTeacherId": "teacher_58",
+    "capacity": 30
+  },
+  {
+    "id": "class_2_sec_3",
+    "name": "D",
+    "classId": "class_2",
+    "classTeacherId": "teacher_46",
+    "capacity": 30
+  },
+  {
+    "id": "class_3_sec_0",
+    "name": "A",
+    "classId": "class_3",
+    "classTeacherId": "teacher_22",
+    "capacity": 30
+  },
+  {
+    "id": "class_3_sec_1",
+    "name": "B",
+    "classId": "class_3",
+    "classTeacherId": "teacher_78",
+    "capacity": 30
+  },
+  {
+    "id": "class_3_sec_2",
+    "name": "C",
+    "classId": "class_3",
+    "classTeacherId": "teacher_55",
+    "capacity": 30
+  },
+  {
+    "id": "class_3_sec_3",
+    "name": "D",
+    "classId": "class_3",
+    "classTeacherId": "teacher_82",
+    "capacity": 30
+  },
+  {
+    "id": "class_4_sec_0",
+    "name": "A",
+    "classId": "class_4",
+    "classTeacherId": "teacher_38",
+    "capacity": 30
+  },
+  {
+    "id": "class_4_sec_1",
+    "name": "B",
+    "classId": "class_4",
+    "classTeacherId": "teacher_68",
+    "capacity": 30
+  },
+  {
+    "id": "class_4_sec_2",
+    "name": "C",
+    "classId": "class_4",
+    "classTeacherId": "teacher_61",
+    "capacity": 30
+  },
+  {
+    "id": "class_4_sec_3",
+    "name": "D",
+    "classId": "class_4",
+    "classTeacherId": "teacher_96",
+    "capacity": 30
+  },
+  {
+    "id": "class_5_sec_0",
+    "name": "A",
+    "classId": "class_5",
+    "classTeacherId": "teacher_72",
+    "capacity": 30
+  },
+  {
+    "id": "class_5_sec_1",
+    "name": "B",
+    "classId": "class_5",
+    "classTeacherId": "teacher_44",
+    "capacity": 30
+  },
+  {
+    "id": "class_5_sec_2",
+    "name": "C",
+    "classId": "class_5",
+    "classTeacherId": "teacher_27",
+    "capacity": 30
+  },
+  {
+    "id": "class_5_sec_3",
+    "name": "D",
+    "classId": "class_5",
+    "classTeacherId": "teacher_59",
+    "capacity": 30
+  },
+  {
+    "id": "class_6_sec_0",
+    "name": "A",
+    "classId": "class_6",
+    "classTeacherId": "teacher_3",
+    "capacity": 30
+  },
+  {
+    "id": "class_6_sec_1",
+    "name": "B",
+    "classId": "class_6",
+    "classTeacherId": "teacher_43",
+    "capacity": 30
+  },
+  {
+    "id": "class_6_sec_2",
+    "name": "C",
+    "classId": "class_6",
+    "classTeacherId": "teacher_22",
+    "capacity": 30
+  },
+  {
+    "id": "class_6_sec_3",
+    "name": "D",
+    "classId": "class_6",
+    "classTeacherId": "teacher_96",
+    "capacity": 30
+  },
+  {
+    "id": "class_7_sec_0",
+    "name": "A",
+    "classId": "class_7",
+    "classTeacherId": "teacher_54",
+    "capacity": 30
+  },
+  {
+    "id": "class_7_sec_1",
+    "name": "B",
+    "classId": "class_7",
+    "classTeacherId": "teacher_83",
+    "capacity": 30
+  },
+  {
+    "id": "class_7_sec_2",
+    "name": "C",
+    "classId": "class_7",
+    "classTeacherId": "teacher_79",
+    "capacity": 30
+  },
+  {
+    "id": "class_7_sec_3",
+    "name": "D",
+    "classId": "class_7",
+    "classTeacherId": "teacher_91",
+    "capacity": 30
+  },
+  {
+    "id": "class_8_sec_0",
+    "name": "A",
+    "classId": "class_8",
+    "classTeacherId": "teacher_12",
+    "capacity": 30
+  },
+  {
+    "id": "class_8_sec_1",
+    "name": "B",
+    "classId": "class_8",
+    "classTeacherId": "teacher_98",
+    "capacity": 30
+  },
+  {
+    "id": "class_8_sec_2",
+    "name": "C",
+    "classId": "class_8",
+    "classTeacherId": "teacher_72",
+    "capacity": 30
+  },
+  {
+    "id": "class_8_sec_3",
+    "name": "D",
+    "classId": "class_8",
+    "classTeacherId": "teacher_78",
+    "capacity": 30
+  },
+  {
+    "id": "class_9_sec_0",
+    "name": "A",
+    "classId": "class_9",
+    "classTeacherId": "teacher_54",
+    "capacity": 30
+  },
+  {
+    "id": "class_9_sec_1",
+    "name": "B",
+    "classId": "class_9",
+    "classTeacherId": "teacher_71",
+    "capacity": 30
+  },
+  {
+    "id": "class_9_sec_2",
+    "name": "C",
+    "classId": "class_9",
+    "classTeacherId": "teacher_88",
+    "capacity": 30
+  },
+  {
+    "id": "class_9_sec_3",
+    "name": "D",
+    "classId": "class_9",
+    "classTeacherId": "teacher_29",
+    "capacity": 30
+  },
+  {
+    "id": "class_10_sec_0",
+    "name": "A",
+    "classId": "class_10",
+    "classTeacherId": "teacher_8",
+    "capacity": 30
+  },
+  {
+    "id": "class_10_sec_1",
+    "name": "B",
+    "classId": "class_10",
+    "classTeacherId": "teacher_72",
+    "capacity": 30
+  },
+  {
+    "id": "class_10_sec_2",
+    "name": "C",
+    "classId": "class_10",
+    "classTeacherId": "teacher_66",
+    "capacity": 30
+  },
+  {
+    "id": "class_10_sec_3",
+    "name": "D",
+    "classId": "class_10",
+    "classTeacherId": "teacher_67",
+    "capacity": 30
+  },
+  {
+    "id": "class_11_sec_0",
+    "name": "A",
+    "classId": "class_11",
+    "classTeacherId": "teacher_26",
+    "capacity": 30
+  },
+  {
+    "id": "class_11_sec_1",
+    "name": "B",
+    "classId": "class_11",
+    "classTeacherId": "teacher_17",
+    "capacity": 30
+  },
+  {
+    "id": "class_11_sec_2",
+    "name": "C",
+    "classId": "class_11",
+    "classTeacherId": "teacher_20",
+    "capacity": 30
+  },
+  {
+    "id": "class_11_sec_3",
+    "name": "D",
+    "classId": "class_11",
+    "classTeacherId": "teacher_80",
+    "capacity": 30
+  },
+  {
+    "id": "class_12_sec_0",
+    "name": "A",
+    "classId": "class_12",
+    "classTeacherId": "teacher_69",
+    "capacity": 30
+  },
+  {
+    "id": "class_12_sec_1",
+    "name": "B",
+    "classId": "class_12",
+    "classTeacherId": "teacher_38",
+    "capacity": 30
+  },
+  {
+    "id": "class_12_sec_2",
+    "name": "C",
+    "classId": "class_12",
+    "classTeacherId": "teacher_67",
+    "capacity": 30
+  },
+  {
+    "id": "class_12_sec_3",
+    "name": "D",
+    "classId": "class_12",
+    "classTeacherId": "teacher_42",
+    "capacity": 30
+  },
+  {
+    "id": "class_13_sec_0",
+    "name": "A",
+    "classId": "class_13",
+    "classTeacherId": "teacher_31",
+    "capacity": 30
+  },
+  {
+    "id": "class_13_sec_1",
+    "name": "B",
+    "classId": "class_13",
+    "classTeacherId": "teacher_13",
+    "capacity": 30
+  },
+  {
+    "id": "class_13_sec_2",
+    "name": "C",
+    "classId": "class_13",
+    "classTeacherId": "teacher_36",
+    "capacity": 30
+  },
+  {
+    "id": "class_13_sec_3",
+    "name": "D",
+    "classId": "class_13",
+    "classTeacherId": "teacher_55",
+    "capacity": 30
+  },
+  {
+    "id": "class_14_sec_0",
+    "name": "A",
+    "classId": "class_14",
+    "classTeacherId": "teacher_74",
+    "capacity": 30
+  },
+  {
+    "id": "class_14_sec_1",
+    "name": "B",
+    "classId": "class_14",
+    "classTeacherId": "teacher_86",
+    "capacity": 30
+  },
+  {
+    "id": "class_14_sec_2",
+    "name": "C",
+    "classId": "class_14",
+    "classTeacherId": "teacher_2",
+    "capacity": 30
+  },
+  {
+    "id": "class_14_sec_3",
+    "name": "D",
+    "classId": "class_14",
+    "classTeacherId": "teacher_96",
+    "capacity": 30
+  }
+]

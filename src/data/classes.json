@@ -1,0 +1,72 @@
+[
+  {
+    "id": "class_1",
+    "name": "LKG",
+    "schoolId": "school_01"
+  },
+  {
+    "id": "class_2",
+    "name": "UKG",
+    "schoolId": "school_01"
+  },
+  {
+    "id": "class_3",
+    "name": "Grade 1",
+    "schoolId": "school_01"
+  },
+  {
+    "id": "class_4",
+    "name": "Grade 2",
+    "schoolId": "school_01"
+  },
+  {
+    "id": "class_5",
+    "name": "Grade 3",
+    "schoolId": "school_01"
+  },
+  {
+    "id": "class_6",
+    "name": "Grade 4",
+    "schoolId": "school_01"
+  },
+  {
+    "id": "class_7",
+    "name": "Grade 5",
+    "schoolId": "school_01"
+  },
+  {
+    "id": "class_8",
+    "name": "Grade 6",
+    "schoolId": "school_01"
+  },
+  {
+    "id": "class_9",
+    "name": "Grade 7",
+    "schoolId": "school_01"
+  },
+  {
+    "id": "class_10",
+    "name": "Grade 8",
+    "schoolId": "school_01"
+  },
+  {
+    "id": "class_11",
+    "name": "Grade 9",
+    "schoolId": "school_01"
+  },
+  {
+    "id": "class_12",
+    "name": "Grade 10",
+    "schoolId": "school_01"
+  },
+  {
+    "id": "class_13",
+    "name": "Grade 11",
+    "schoolId": "school_01"
+  },
+  {
+    "id": "class_14",
+    "name": "Grade 12",
+    "schoolId": "school_01"
+  }
+]
